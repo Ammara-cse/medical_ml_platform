@@ -1,116 +1,145 @@
-# Medical ML Platform
+# 🏥 Oncology Clinical Decision Support System
 
-An interactive Machine Learning platform for medical data analysis, predictive modelling, model benchmarking, and intelligent insights.
+### AI-Powered Cancer Risk Assessment, Machine Learning Benchmarking & Clinical Decision Support
 
-## Overview
+An interactive AI-powered clinical decision support platform designed to analyze patient diagnostic data, assess cancer risk, compare machine learning models, visualize complex medical datasets, and provide data-driven treatment recommendations.
 
-Medical ML Platform is a Python-based machine learning application designed to explore medical data using different machine learning algorithms.
+## 🚀 Project Overview
 
-The platform provides an interactive dashboard for exploring predictive models, comparing their performance, and visualizing machine learning results.
+The Oncology Clinical Decision Support System integrates machine learning and data analytics to support cancer risk assessment and clinical research.
 
-## Features
+The platform provides an interactive dashboard where users can perform individual patient assessments, upload batch patient records, evaluate multiple ML algorithms, visualize diagnostic patterns, and explore treatment recommendations based on similar patient profiles.
 
-- **Interactive Dashboard:** User-friendly interface for exploring ML functionality.
-- **Machine Learning Models:** Implementation of linear models, SVM, neural networks, and ensemble methods.
-- **Model Benchmarking:** Compare different machine learning approaches.
-- **Dimensionality Reduction:** Explore PCA and other dimensionality reduction techniques.
-- **Unsupervised Learning:** Explore clustering and recommendation techniques.
-- **PAC Learning:** Calculate and analyze PAC learning-related metrics.
-- **Automated Testing:** Test important machine learning components.
+## ✨ Key Features
 
-## Technologies Used
+### 1. 🔬 Live Patient Risk Diagnosis
+- Manual patient diagnostic parameter input.
+- Predicts cancer risk using machine learning.
+- Displays diagnostic verdict and risk probability.
+- Provides an automated action recommendation.
+- Supports batch patient data upload through CSV files.
 
-| Technology | Purpose |
+### 2. 🤖 Multi-Model Diagnostic Benchmarking
+- Logistic Regression
+- Support Vector Machine (SVM)
+- Multi-Layer Perceptron (MLP)
+- Gradient Boosting
+- Random Forest
+- Scratch Perceptron implemented using NumPy.
+
+Includes model performance evaluation, accuracy comparison, ROC-AUC analysis, training loss curves, and feature importance visualization.
+
+### 3. 📊 Dimensionality Reduction & Visualization
+- Principal Component Analysis (PCA)
+- t-SNE
+- 2D scatter plot visualization.
+- Visual comparison of malignant and benign patient data.
+
+### 4. 📐 PAC Learning Theoretical Bounds
+- Calculates theoretical training sample requirements.
+- Uses Probably Approximately Correct (PAC) learning theory.
+- Interactive error and failure probability parameters.
+
+### 5. 💊 Treatment Recommendation
+- Collaborative Filtering-based recommendation.
+- Identifies similar patient profiles.
+- Suggests treatment regimens based on patient similarity and historical treatment patterns.
+
+### 6. 🔐 Clinical Access Login
+- Login interface for controlled application access.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
 |---|---|
-| Python | Core programming language |
-| Streamlit | Interactive dashboard |
-| NumPy | Numerical computing |
-| Pandas | Data processing |
-| Scikit-learn | Machine learning |
-| Plotly | Data visualization |
+| Programming Language | Python |
+| Frontend / Dashboard | Streamlit |
+| Machine Learning | Scikit-learn |
+| Numerical Computing | NumPy |
+| Data Processing | Pandas |
+| Data Visualization | Plotly |
+| Dimensionality Reduction | PCA, t-SNE |
+| Version Control | Git & GitHub |
 
-## Project Structure
+## 📂 Project Modules
 
-```text
-medical_ml_platform/
-│
-├── Dockerfile/
-├── app/
-│   └── dashboard.py
-│
-├── src/
-│   ├── engine/
-│   └── utils/
-│
-├── tests/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+1. Clinical Access Login
+2. Patient Data Management
+3. Live Cancer Risk Prediction
+4. Multi-Model Benchmarking
+5. PCA & t-SNE Visualization
+6. PAC Learning Analysis
+7. Collaborative Filtering Treatment Recommendation
 
-## Installation and Setup
+## ⚙️ Installation & Setup
 
-### 1. Clone the repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Ammara-cse/medical_ml_platform.git
 ```
 
-### 2. Navigate to the project directory
+**2. Navigate to the project directory**
 
 ```bash
 cd medical_ml_platform
 ```
 
-### 3. Create a virtual environment
+**3. Create a virtual environment**
 
 ```bash
-python -m venv .venv
+python -m venv venv
 ```
 
-### 4. Activate the environment (Windows)
+**4. Activate the virtual environment**
 
-```powershell
-.venv\Scripts\activate
+Windows:
+
+```bash
+venv\Scripts\activate
 ```
 
-### 5. Install dependencies
+**5. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the application
+**6. Run the application**
 
 ```bash
-streamlit run app/dashboard.py
+streamlit run app.py
 ```
 
-## Testing
+Open the local URL displayed in your terminal.
 
-Run the test suite using:
+## 📊 Dataset
 
-```bash
-pytest
-```
+The project uses breast cancer diagnostic features for machine learning-based classification.
 
-## Future Improvements
+The application supports CSV-based patient data upload for batch analysis.
 
-- Improve model evaluation and comparison.
-- Enhance dashboard functionality.
-- Add additional visualization techniques.
-- Improve model explainability.
-- Expand automated testing.
+## 🎯 Project Objectives
 
-## Disclaimer
+- Apply machine learning techniques to medical diagnostic datasets.
+- Compare the performance of different classification algorithms.
+- Visualize high-dimensional medical data.
+- Explore PAC learning theoretical concepts.
+- Demonstrate collaborative filtering for treatment recommendation.
+- Develop an interactive and user-friendly clinical analytics platform.
 
-This project is intended for educational and research purposes. It is not a clinically validated medical device and must not be used as a substitute for professional medical diagnosis or treatment.
+## ⚠️ Disclaimer
 
-## Author
+This project is developed for educational and research purposes only. Predictions and recommendations are experimental and must not be used as a substitute for professional medical diagnosis or treatment decisions.
+
+## 👩‍💻 Developer
 
 **Ammara Sirkhot**
 
 Computer Science Engineering Student
 
-GitHub: [@Ammara-cse](https://github.com/Ammara-cse)
+GitHub: [Ammara-cse](https://github.com/Ammara-cse)
+
+---
+
+⭐ If you find this project interesting, consider starring the repository!
